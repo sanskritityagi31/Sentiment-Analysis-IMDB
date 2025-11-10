@@ -1,0 +1,13 @@
+# Python / VSCode
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+
+# Model / data
+*.h5
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
